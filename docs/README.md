@@ -1,6 +1,6 @@
-# Mayank Sethi’s notebook
+# Writing guide
 
-Edit the Markdown in site. The preview folder is generated and can be opened directly in a browser. This draft has no upload service or database.
+All paths below are relative to the website source folder. Only commit material intended for public viewing.
 
 ## Add a photo
 
@@ -22,7 +22,7 @@ The newest date appears on Home. The diary shows every entry, newest first. Tap 
 
 ## Add a note
 
-Copy one of the files in `_posts/`. Use a unique filename such as `2026-12-27-one-question.md`. The date comes from the filename. Set the title in quotes and choose a kind such as Observation, Reflection or Prediction. Keep published filenames unchanged to preserve links. Avoid the page names index, now, notes, journey and photos.
+Copy one of the files in `_posts/`. Use a unique filename such as `2026-12-27-one-question.md`. The date comes from the filename. Set the title in quotes and choose a kind such as Observation, Reflection or Prediction. An optional `summary` field sets the homepage preview. Keep published filenames unchanged to preserve links. Avoid the page names index, now, notes, books, journey and photos.
 
 ## Update the other pages
 
@@ -32,7 +32,7 @@ Edit `now.md`, `journey.md` and the introduction in `index.html`. The homepage a
 
 From this folder with Jekyll installed, run `jekyll serve` and open the local address printed by Jekyll. For a portable preview use `jekyll build --destination ../preview`. Keep the generated folder outside the source.
 
-The existing GitHub Pages source is the docs folder on the gh-pages branch. For publication, review the personal copy and photos first, preserve the current version in Git, then replace the old theme files in that folder with the contents of site. No change to the Pages source setting is needed.
+GitHub Pages publishes the `docs/` directory on `gh-pages`. Keep the same source on `main`.
 
 ## Add a book
 
