@@ -4,8 +4,6 @@
 
 My personal notebook for observations, photos, and predictions that future me may regret putting in writing.
 
-[![Homepage preview](homepage.png)](https://mayanksethi31.github.io/)
-
 ## Editing the site
 
 The site uses Jekyll, Markdown, and a custom layout with light and dark themes. All source files live in [docs](docs/). The [writing guide](docs/README.md) includes templates for photos, notes, and books.
