@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ede0c8"/><stop offset="1" stop-color="#fff2d7"/></linearGradient>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="fir" d="M0 0l-4 14 2-1-5 12 4-2-7 15 6-3-9 16 11-3v10h4V48l11 3-9-16 6 3-7-15 4 2-5-12 2 1z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H300V300H0z"/>
+<circle cx="184" cy="101" r="37" fill="#d7774e"/>
+<path fill="#d5ae87" d="M0 152L48 127 62 129 91 111 145 142 160 137 200 155 264 113 300 130V300H0Z"/>
+<path fill="#b87355" d="M0 141Q52 135 109 169T202 178Q251 153 300 151V300H0Z"/>
+<path fill="#f4ddba" d="M0 181H300V300H0z"/>
+<path stroke="#dfa17c" stroke-linecap="round" stroke-width="2" d="M162 185h38m-25 5h31m-44 6h29m-13 4h23m-36 6h26m-13 8h8"/>
+<path fill="#736d54" d="M300 127Q266 136 238 164L199 181H300Z"/>
+<path fill="#475248" d="M0 158Q46 169 75 186L146 204H0Z"/>
+<path fill="#293d39" d="M0 211Q87 219 135 241Q202 221 237 198L300 172V300H0Z"/>
+<g fill="#293d39"><use href="#fir" transform="translate(242 144)"/><use href="#fir" transform="translate(267 108) scale(1.55)"/><use href="#fir" transform="translate(222 174) scale(.65)"/><use href="#fir" transform="translate(65 173)"/><use href="#fir" transform="translate(43 148) scale(1.4)"/></g>
+<path fill="none" stroke="#514739" stroke-width="2" stroke-linecap="round" d="M78 79q7-1 11 5 2-7 10-8m3-11q5 0 8 4 2-5 7-6"/>
+<path filter="url(#paper)" opacity=".16" d="M0 0H300V300H0Z"/>
+</svg>

@@ -1,0 +1,16 @@
+---
+layout: default
+title: Reads
+---
+<p>Books I’ve read and the ideas that stuck with me. Buying a book doesn’t count, unfortunately.</p>
+{% assign books = site.data.books | sort: "finished" | reverse %}
+{% for book in books %}
+<section class="book">
+  <time datetime="{{ book.finished }}">{{ book.finished | date: "%B %Y" }}</time>
+  <div><h2>{{ book.title | escape }}</h2>
+  <small>by {{ book.author | escape }}</small>
+  {% if book.note %}<p>{{ book.note | escape }}</p>{% endif %}</div>
+</section>
+{% else %}
+<p class="empty">No books logged yet.</p>
+{% endfor %}

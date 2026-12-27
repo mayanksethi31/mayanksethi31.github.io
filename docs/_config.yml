@@ -1,9 +1,14 @@
 title: Mayank Sethi
-logo: /assets/img/personal.png
-description: A machine learning and software development professional.
-google_analytics:
-theme: jekyll-theme-minimal
-github:
-  is_user_page: true
-Resume: true
-Linkedin: true
+permalink: /:title.html
+timezone: UTC
+collections:
+  photos:
+    output: false
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: default
+      section: Notes
+exclude: [README.md]

@@ -1,0 +1,32 @@
+---
+layout: default
+title: Home
+---
+<section class="intro">
+  <div class="portrait"><img src="assets/mayank.jpg" alt="Mayank Sethi wearing a Berkeley graduation stole"></div>
+  <h1>Building intelligence<br>for <em>silicon.</em></h1>
+  <div class="bio">
+    <p>I use AI to help engineers catch bugs in chip designs. Silicon is an expensive place to find a typo.</p>
+    <p>This is where I keep observations, photos, and predictions that future me may regret putting in writing.</p>
+    <div class="links"><a href="now.html">My current focus →</a><a href="journey.html">My journey →</a></div>
+  </div>
+</section>
+<section class="journal">
+  <div class="bar"><h2>Recent notes</h2><a href="notes.html">All notes →</a></div>
+  <div class="stories">
+  {% for post in site.posts limit:4 %}
+    <a class="story" href="{{post.url | remove_first: '/'}}">
+      <div><span>{{post.kind}}</span> · <time datetime="{{post.date | date: '%Y-%m-%d'}}">{{post.date | date: "%d %b %Y"}}</time></div>
+      <h3>{{post.title | escape}}</h3>
+      <p>{% if post.summary %}{{post.summary | escape}}{% else %}{{post.excerpt | strip_html | strip | truncatewords: 25}}{% endif %}</p>
+    </a>
+  {% endfor %}
+  </div>
+</section>
+{% assign latest = site.photos | sort: 'date' | last %}
+{% if latest %}
+<section class="journal">
+  <div class="bar"><h2>Photo diary</h2><a href="photos.html">Open diary →</a></div>
+  <a class="memory" href="photos.html"><img alt="{{latest.alt | escape}}" src="{{latest.image}}"><div><small>{{latest.date | date: "%B %Y"}}</small><strong>{{latest.title | escape}}</strong></div></a>
+</section>
+{% endif %}

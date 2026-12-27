@@ -1,0 +1,11 @@
+---
+layout: default
+title: Photo Diary
+---
+<p>Moments I want to remember, one photograph at a time.</p>
+{% assign entries = site.photos | sort: 'date' | reverse %}
+{% for entry in entries %}
+<figure><button class="zoom" aria-label="Enlarge {{entry.title | escape}}"><img src="{{entry.image}}" alt="{{entry.alt | escape}}" loading="lazy"></button>
+<figcaption><small>{{entry.date | date: "%d %B %Y"}}{% if entry.place %} · {{entry.place | escape}}{% endif %}</small><h2>{{entry.title | escape}}</h2>{{entry.content | markdownify}}</figcaption></figure>
+{% else %}<p class="empty">No photographs yet.</p>{% endfor %}
+<dialog aria-label="Enlarged photograph"><button aria-label="Close photograph">×</button><img alt=""></dialog>

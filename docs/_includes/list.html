@@ -1,0 +1,1 @@
+{% for post in site.posts limit:include.limit %}<a class="row" href="{{post.url | remove_first: '/'}}"><time>{{post.date | date: "%d %b %Y"}}</time><strong>{{post.title | escape}}</strong><small>{{post.kind}}</small></a>{% endfor %}
