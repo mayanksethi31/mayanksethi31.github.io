@@ -115,8 +115,8 @@ footer{flex-wrap:wrap;gap:6px 14px}
 }
 
 /* Homepage contact links */
-.social-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:15px}
+.social-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:12px}
 .social-links a{display:inline-flex;align-items:center;gap:6px;min-height:32px;color:var(--quiet);font-size:14px;font-weight:500}
-.social-links svg{width:18px;height:18px;flex:none}
+.social-links svg{width:14px;height:14px;flex:none}
 .social-links a:hover,.social-links a:focus-visible{color:var(--accent)}
 @media(max-width:760px){.social-links{gap:6px 16px}.social-links a{min-height:40px}}
