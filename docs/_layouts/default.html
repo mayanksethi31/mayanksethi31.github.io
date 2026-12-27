@@ -9,7 +9,7 @@
 </head>
 <body>
 <header><a href="index.html" class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="6" width="20" height="20" rx="4"/><path d="M11 2v4m5-4v4m5-4v4M11 26v4m5-4v4m5-4v4M2 11h4m-4 5h4m-4 5h4m20-10h4m-4 5h4m-4 5h4"/><path fill="currentColor" stroke="none" d="M16 9Q17 15 23 16Q17 17 16 23Q15 17 9 16Q15 15 16 9"/></svg>Mayank Sethi</a>
-<nav aria-label="Main">{% assign names="Home,Journey,Notes,Reads,Photo Diary,Now" | split: "," %}{% assign urls="index,journey,notes,books,photos,now" | split: "," %}{% for name in names %}<a href="{{ urls[forloop.index0] }}.html" {% if page.title == name or page.section == name %}aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}</nav>
+<nav aria-label="Main">{% assign names="Home,Journey,Notes,Explore,Reads,Photo Diary,Now" | split: "," %}{% assign urls="index,journey,notes,explore,books,photos,now" | split: "," %}{% for name in names %}<a href="{{ urls[forloop.index0] }}.html" {% if page.title == name or page.section == name %}aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}</nav>
 <button id="theme" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/><g><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g></svg></button></header>
 <main>
 {% if page.title == "Home" %}{{content}}{% else %}
