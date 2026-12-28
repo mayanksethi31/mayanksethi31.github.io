@@ -14,7 +14,7 @@
 <main>
 {% if page.title == "Home" %}{{content}}{% else %}
 <article>
-{% if page.section == "Notes" %}<a href="notes.html">← All notes</a><p class="meta">{{page.date | date: "%d %B %Y"}} · {{page.kind}}</p>{% endif %}
+{% if page.section == "Notes" %}{% assign word_count = content | strip_html | number_of_words %}{% assign reading_minutes = word_count | plus: 224 | divided_by: 225 | at_least: 1 %}<a href="notes.html">← All notes</a><p class="meta">{{page.date | date: "%d %B %Y"}} · {{page.kind}} · {{ reading_minutes }} min read</p>{% endif %}
 <h1>{{page.title | escape}}</h1>
 {{content}}
 </article>{% endif %}
