@@ -8,23 +8,35 @@ kind: Reflection
 
 We often talk about success as if it means the same thing to everyone. But before asking what makes someone successful, I think it's worth asking what success actually means to them.
 
-- **Wealth:** Generating enormous wealth and building financial independence.
-- **Recognition:** Being seen, identified, and respected for who you are or what you've built.
-- **Freedom:** Removing barriers in life. Going from not being able to afford something you need or want to being able to buy it without worrying.
-- **Health:** Living with strength, energy, and good health.
-- **Creation:** Starting a company of your own and bringing an idea into the world.
+## The four axes of success
 
-For someone, success could be one of these. For another, it could be a combination. The definition can also change over the course of a life.
+I think of success as a position in a four-dimensional space, rather than a single score.
+
+- **Money:** The wealth and financial independence you have built.
+- **Fame:** How widely you are known and recognized for who you are or what you have done.
+- **Power:** Your ability to influence decisions and shape outcomes.
+- **Fulfillment:** How meaningful and satisfying your life feels to you.
+
+<div role="group" aria-label="Four-dimensional success vector" style="box-sizing:border-box;margin:1.6rem 0;padding:1rem .75rem;border:1px solid currentColor;border-radius:.55rem;text-align:center;overflow-x:auto;">
+  <math display="block" xmlns="http://www.w3.org/1998/Math/MathML" aria-label="Success vector equals money, fame, power, fulfillment" style="font-size:clamp(1.25rem,4.4vw,2rem);">
+    <mrow><mi mathvariant="bold">S</mi><mo>=</mo><mo>(</mo><msub><mi>s</mi><mn>1</mn></msub><mo>,</mo><msub><mi>s</mi><mn>2</mn></msub><mo>,</mo><msub><mi>s</mi><mn>3</mn></msub><mo>,</mo><msub><mi>s</mi><mn>4</mn></msub><mo>)</mo></mrow>
+  </math>
+  <div style="margin-top:.45rem;font-size:.85rem;opacity:.75;">1. Money · 2. Fame · 3. Power · 4. Fulfillment</div>
+</div>
+
+A person can be extraordinarily wealthy without being famous, famous without having much power, or powerful without feeling fulfilled. Someone else might define success as finally being able to afford something that was once out of reach, enjoying good health, spending time with loved ones, or starting a company of their own.
+
+These axes need not move together, and we don't have to give them equal importance. What matters to us can also change over the course of a life.
 
 ## A function, not a single trait
 
-I don't think there is one perfect formula for success. Some people excel in one dimension, others in another. What matters is how these unique strengths come together.
+I don't think there is one perfect formula for success. Some people excel in one dimension, others in another. What matters is how these unique strengths come together to move us along the axes we value.
 
 <div role="group" aria-label="Formula for success" style="box-sizing:border-box;margin:1.6rem 0;padding:1.15rem .75rem;border:1px solid currentColor;border-radius:.55rem;text-align:center;overflow-x:auto;">
   <math display="block" xmlns="http://www.w3.org/1998/Math/MathML" aria-label="S equals f of I, E, B, D, A, P, R, and L" style="font-size:clamp(1.25rem,4.4vw,2rem);">
-    <mrow><mi>S</mi><mo>=</mo><mi>f</mi><mo>(</mo><mi>I</mi><mo>,</mo><mi>E</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>D</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>P</mi><mo>,</mo><mi>R</mi><mo>,</mo><mi>L</mi><mo>)</mo></mrow>
+    <mrow><mi mathvariant="bold">S</mi><mo>=</mo><mi>f</mi><mo>(</mo><mi>I</mi><mo>,</mo><mi>E</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>D</mi><mo>,</mo><mi>A</mi><mo>,</mo><mi>P</mi><mo>,</mo><mi>R</mi><mo>,</mo><mi>L</mi><mo>)</mo></mrow>
   </math>
-  <div style="margin-top:.45rem;font-size:.85rem;opacity:.75;">S = success, as defined by the individual</div>
+  <div style="margin-top:.45rem;font-size:.85rem;opacity:.75;">S = success across the axes that matter to the individual</div>
 </div>
 
 - **I — Intelligence:** Thinking clearly.
