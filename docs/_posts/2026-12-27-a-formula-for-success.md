@@ -24,9 +24,22 @@ I think of success as a position in a four-dimensional space, rather than a sing
   <div style="margin-top:.45rem;font-size:.85rem;opacity:.75;">1. Money · 2. Fame · 3. Power · 4. Fulfillment</div>
 </div>
 
-A person can be extraordinarily wealthy without being famous, famous without having much power, or powerful without feeling fulfilled. Someone else might define success as finally being able to afford something that was once out of reach, enjoying good health, spending time with loved ones, or starting a company of their own.
+A person can be extraordinarily wealthy without being famous, famous without having much power, or powerful without feeling fulfilled.
 
 These axes need not move together, and we don't have to give them equal importance. What matters to us can also change over the course of a life.
+
+### What does fulfillment mean?
+
+Money, fame, and power are largely visible to the outside world. Fulfillment is more personal. It is about whether the life we are building is one we actually want to live.
+
+- **Health:** Being physically and mentally well enough to enjoy life.
+- **Relationships:** Having people to love, trust, and share life with.
+- **Freedom:** Being able to make your own choices and spend your time on what matters to you. Sometimes this simply means finally being able to afford something that was once out of reach.
+- **Growth:** Experiencing the joy of learning, becoming more capable, and realizing your potential.
+- **Purpose and creation:** Finding meaning in what you do, whether that's starting a company, creating something of your own, or contributing to other people's lives.
+- **Contentment:** Appreciating what you have while still being ambitious about what you want to achieve.
+
+These are ways of understanding fulfillment, not separate axes of success. For one person, building a company might be the most fulfilling thing they could do. For another, it might be raising a family or living a healthy, peaceful life.
 
 ## A function, not a single trait
 
