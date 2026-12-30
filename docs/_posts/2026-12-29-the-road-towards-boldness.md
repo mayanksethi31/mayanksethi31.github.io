@@ -81,17 +81,59 @@ Consider two variables: whether someone has strong alternatives in the job marke
 
 These are hypothetical situations, not predictions about individuals. They explain why we cannot rank people simply by the risks they appear to take. Nor can we assume that a person from a non-prestigious college has nothing to lose.
 
+## The middle-class paradox
+
+Why might someone from an Indian middle-class family feel especially reluctant to make a drastic leap in social mobility?
+
+I think the answer lies in how the family arrived at its present position. For many first-generation middle-class households, security itself was the achievement. Education opened the door to a salaried profession, which brought a steady income, a home, and a measure of respect. The strategies that helped the family get here were often patience, saving, good marks, and avoiding large mistakes. A different strategy may be needed to move further, but abandoning the old one can feel like abandoning the very lessons that worked.
+
+A few mechanisms are worth distinguishing:
+
+- **A fragile financial floor.** Someone may have an impressive salary and still have relatively little accumulated wealth. The salary supports living expenses, parents, education and other commitments; it is not all available to fund experimentation.
+- **The burden of a collective achievement.** A child's admission to a respected university or prestigious job can feel like the culmination of a family's sacrifices. Leaving that path can be perceived as putting the family's progress at risk, not just one's own.
+- **Familiar paths and unfamiliar rules.** Competitive exams, degrees and promotions offer recognizable measures of progress. Entrepreneurship offers fewer predetermined milestones. Someone raised to succeed in structured environments may need time to develop confidence in making decisions without a clear syllabus.
+- **Reputation and social permission.** A job title or qualification can be an important sign of having moved up in society. Losing that recognizable identity, even temporarily, can be difficult when one's surroundings value consistency and respectability.
+- **The high cost of going backwards.** For a family with inherited assets, a failed business might be an expensive lesson. For a household which has only recently achieved stability, it might mean having to reconstruct years of progress. The downside feels asymmetric: the possible loss can seem more immediate and concrete than the potential upside.
+
+This doesn't mean middle-class people are always afraid of risk. In fact, they may accept enormous uncertainty when pursuing a socially established route to stability. Think of the years some Indian graduates spend preparing for government recruitment examinations despite the possibility of not securing a position. Research from [Azim Premji University on public-sector recruitment](https://azimpremjiuniversity.edu.in/publications/2023/report/the-indian-labour-market-through-the-lens-of-public-sector-recruitment) documents intense demand for such employment against a background of aspirations, weak private-sector alternatives and a desire for stable earnings.
+
+So the question is not simply whether someone tolerates risk. It is which risks they see as legitimate, understandable and recoverable.
+
+There is also no single Indian middle class. An established merchant family, a family of government employees, and a newly upwardly mobile salaried household may all be described as middle class while having very different kinds of resources and attitudes towards enterprise. It would be unfair to treat them as having one personality.
+
+Perhaps the paradox is this: **the habits that help a family secure upward mobility can sometimes become the habits that make the next leap difficult.**
+
 ## Different roads in India
 
-Four contrasting journeys make this distinction concrete.
+Four contrasting journeys illustrate not just different circumstances, but different formative experiences. It is worth looking beyond the moment each person founded a company.
 
-**Narayana Murthy.** Murthy earned his master's degree at IIT Kanpur. His first software venture, Softronics, failed. He returned to employment, gathered experience and collaborators, and founded Infosys shortly before turning 35, with financial help from his wife, Sudha Murty. His story illustrates that boldness can involve trying, regrouping, and trying again, and that even modest backing matters. [Murthy's Harvard Business School oral history](https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/narayana-murthy) and [their interview](https://www.moneycontrol.com/news/business/my-wife-was-my-safety-net-supported-my-dream-nr-narayana-murthy-and-sudha-murty-on-the-infosys-journey-and-their-life-goals-9709171.html)
+### Sarath Babu: developing the capacity to lead
 
-**Yash Garg.** An IIT Delhi graduate, he has described discovering that his family owed more than ₹1 crore. He postponed his entrepreneurial plans, worked towards securing better employment at Google, helped repay the debt, and then left his job to build a business. The same degree that gave him options also gave him a way to transform his family's circumstances before taking a leap. [His account in Hindustan Times](https://www.hindustantimes.com/trending/iit-delhi-graduate-puts-startup-dream-on-hold-joins-google-to-clear-parents-1-crore-debt-101794985555359.html/)
+Sarath Babu grew up in a Chennai slum, where his mother supported five children through several jobs, including selling idlis. He helped sell food and initially aspired to earn a steady salary for the family. Making money through bookbinding as a schoolboy, and coordinating the work of 20 other children, gave him an early experience of earning and managing.
 
-**Sarath Babu.** Having grown up in poverty in Chennai, he gained an engineering education at BITS Pilani and a management education at IIM Ahmedabad. He declined a lucrative job offer to start his catering business. His choice challenges the idea that a disadvantaged person with a prestigious education must always wait until financial security is established. His desire to create employment for others was part of his motivation. [BITS alumni account](https://sandpaper.bitsaa.org/archives/pdf/SandpaperWinter2008.pdf#page=15)
+At BITS Pilani he initially struggled socially. He gained confidence after contributing to engineering exhibitions, and was eventually elected to lead one involving around 100 students. His peers encouraged him to pursue management education. While preparing for the entrance examination, he began to connect the hunger he had experienced with the employment created by industrialists such as Ambani and Murthy. He worked at Polaris for 30 months, cleared his debts, and went to IIM Ahmedabad. There, he managed the student mess and found peers who shared his entrepreneurial ambitions. Friends helped him establish the company; his institutional reputation helped him obtain a bank loan. [His 2006 interview](https://www.rediff.com/business/special/spec/20060831.htm)
 
-**Kalpana Saroj.** She grew up in a financially disadvantaged Dalit family in Maharashtra, escaped an abusive child marriage, and worked in a garment factory before building several businesses and taking over Kamani Tubes in 2006. Her route into business was not through an elite engineering or management school. It involved building skills, opportunities and relationships over time under very different circumstances. [Her interview](https://www.vccircle.com/people-look-at-the-quality-of-your-work-and-not-your-caste-kamani-tubes-kalpana-saroj)
+What strikes me is how his confidence and purpose developed gradually. His childhood gave him a reason to care about poverty and hunger; leadership experiences showed him what he could do; exposure to entrepreneurs gave him a vision; and educational and professional networks gave him tools to act. His choice was not born solely out of desperation. By the time he turned down a lucrative job offer, he had spent years cultivating his ability to take that decision.
+
+### Narayana Murthy: education, values and accumulated experience
+
+Murthy grew up in a lower-middle-class family with a schoolteacher father and seven siblings. In his oral history, he describes a home where children cared for each other, discussed India's development over dinner, and learned English through literary texts read with their father. He also recalls teachers who inspired him. [Computer History Museum oral history](https://archive.computerhistory.org/resources/access/text/2019/03/102740329-05-01-acc.pdf)
+
+His academic upbringing exposed him to possibilities beyond the family's finances. He earned a master's degree at IIT Kanpur, experienced a failed first venture, returned to work, and accumulated experience and collaborators. With financial support from Sudha Murty, he founded Infosys shortly before turning 35. [Harvard Business School oral history](https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/narayana-murthy) and [their interview](https://www.moneycontrol.com/news/business/my-wife-was-my-safety-net-supported-my-dream-nr-narayana-murthy-and-sudha-murty-on-the-infosys-journey-and-their-life-goals-9709171.html)
+
+His journey suggests that even without substantial inherited capital, intellectual stimulation, values, education, relationships and acquired experience can form another kind of foundation for boldness.
+
+### Yash Garg: choosing the right time
+
+Garg's entrepreneurial aspiration was already present when he entered IIT Delhi. During college he discovered the full extent of his family's debt, which exceeded ₹1 crore. He chose salaried work, eventually at Google, to help repay it, and later left employment to pursue business. [His account in Hindustan Times](https://www.hindustantimes.com/trending/iit-delhi-graduate-puts-startup-dream-on-hold-joins-google-to-clear-parents-1-crore-debt-101794985555359.html/)
+
+His story does not establish exactly how his childhood shaped his initial entrepreneurial ambition. What he has made clear is that family circumstances changed the order of his decisions. Securing employment was not a rejection of ambition; it was a way of creating the conditions to pursue it.
+
+### Kalpana Saroj: making opportunities without an elite degree
+
+Saroj grew up in a Dalit family in Maharashtra and experienced an abusive marriage as a child. Her education was interrupted, formal employment options were limited, and the loss of her sister when the family could not afford treatment became, in her own account, a turning point. She acquired tailoring and knitting skills, obtained a loan through a government scheme, built businesses, and eventually took over Kamani Tubes in 2006. [Her interview](https://www.vccircle.com/people-look-at-the-quality-of-your-work-and-not-your-caste-kamani-tubes-kalpana-saroj)
+
+Unlike the three graduates above, her path was not made possible by an elite academic credential. She developed practical skills, established relationships, secured capital and built credibility through successive ventures. Necessity and agency coexisted: the absence of easy alternatives did not make her risks easy, but she found ways to expand her options over time.
 
 These stories are not enough to establish how common any of these paths are. They are examples of different decisions, and we cannot read someone's personality or reconstruct their entire support system from their biography. We also rarely hear about all the people who took comparable risks and failed. That is the danger of judging boldness only through the stories of successful people.
 
