@@ -4,6 +4,8 @@ title: Journey
 ---
 A few projects from my [GitHub archive](https://github.com/mayanksethi31).
 
+Looking ahead: [Wishes →](wishes.html)
+
 ## 2026 · A personal notebook
 
 I’m turning my homepage into a place where I can follow an idea over time, from a passing observation to a reflection years later.
