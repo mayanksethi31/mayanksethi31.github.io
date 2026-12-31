@@ -120,3 +120,12 @@ footer{flex-wrap:wrap;gap:6px 14px}
 .social-links svg{width:14px;height:14px;flex:none}
 .social-links a:hover,.social-links a:focus-visible{color:var(--accent)}
 @media(max-width:760px){.social-links{gap:6px 16px}.social-links a{min-height:40px}}
+
+/* List 100: a public checklist, updated from the wishes data. */
+.wish-progress{padding:13px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);color:var(--quiet);font-size:15px}
+.wish-list{padding-left:1.65em;margin:20px 0 0}
+.wish-list li{padding:9px 0 9px 6px;line-height:1.55}
+.wish-list li::marker{color:var(--quiet);font-variant-numeric:tabular-nums}
+.wish-check{display:inline-block;margin-right:11px;color:var(--quiet);font-size:1.16em;vertical-align:baseline}
+.wish-done .wish-check{color:var(--accent)}
+.wish-date{display:inline-block;margin-left:8px}
